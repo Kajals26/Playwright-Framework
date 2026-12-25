@@ -1,0 +1,59 @@
+2026-12-16 13:59:12 ✖ [ERROR] Login form submission failed: TypeError: _logger.default.info is not a function
+    at LoginPage.fill (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\BasePage.js:40:17)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\LoginPage.js:30:17
+    at TestStepInfoImpl._runStepBody (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1316:14)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\common\index.js:2544:20
+    at raceAgainstDeadline (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright-core\lib\coreBundle.js:5019:10)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\common\index.js:2542:19
+    at _TestTypeImpl._step (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\common\index.js:2539:12)
+    at LoginPage.login (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\LoginPage.js:29:13)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\tests\LoginFunc.spec.js:29:5
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1647:9
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1136:11
+    at TimeoutManager.withRunnable (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:403:14)
+    at TestInfoImpl._runWithTimeout (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1134:7)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1645:7
+    at WorkerMain._runTest (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1618:5)
+    at WorkerMain.runTestGroup (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1520:9)
+    at process.<anonymous> (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\common\index.js:2081:25)
+2026-12-16 13:59:12 ✖ [ERROR] Login form submission failed: TypeError: _logger.default.info is not a function
+    at LoginPage.fill (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\BasePage.js:40:17)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\LoginPage.js:30:17
+    at TestStepInfoImpl._runStepBody (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1316:14)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\common\index.js:2544:20
+    at raceAgainstDeadline (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright-core\lib\coreBundle.js:5019:10)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\common\index.js:2542:19
+    at _TestTypeImpl._step (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\common\index.js:2539:12)
+    at LoginPage.login (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\LoginPage.js:29:13)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\tests\LoginFunc.spec.js:37:5
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1647:9
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1136:11
+    at TimeoutManager.withRunnable (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:403:14)
+    at TestInfoImpl._runWithTimeout (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1134:7)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1645:7
+    at WorkerMain._runTest (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1618:5)
+    at WorkerMain.runTestGroup (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\worker\workerProcessEntry.js:1520:9)
+    at process.<anonymous> (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\node_modules\playwright\lib\common\index.js:2081:25)
+2026-12-22 14:39:19 ✖ [ERROR] Login form submission failed: locator.click: Test timeout of 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Login' })[22m
+[2m    - locator resolved to <input type="submit" value="Login" id="login-button" name="login-button" data-test="login-button" class="submit-button btn_action"/>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - performing click action[22m
+
+    at LoginPage.click (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\BasePage.js:61:19)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\LoginPage.js:53:9
+    at LoginPage.login (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\LoginPage.js:50:7)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\tests\CheckoutCompletePageTest\checkoutCompleteScenarios.spec.js:19:3
+2026-12-22 17:44:00 ✖ [ERROR] Login form submission failed: locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for locator('#password') to be visible[22m
+
+    at LoginPage.fill (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\BasePage.js:182:19)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\LoginPage.js:52:20
+    at LoginPage.login (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\LoginPage.js:50:7)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\tests\LoginPageTest\loginDataDriver.spec.js:8:5

@@ -1,0 +1,33 @@
+2026-12-22 18:21:59 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 18:22:01 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 18:22:04 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 18:22:04 ℹ [INFO] Submitted login form
+2026-12-22 18:22:09 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-22 18:22:09 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-22 18:22:13 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-22 18:22:13 ℹ [INFO] Opened the shopping cart
+2026-12-22 18:22:15 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-22 18:22:15 ℹ [INFO] Started checkout from the cart
+2026-12-22 18:22:18 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-22 18:22:21 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-22 18:22:24 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-22 18:22:24 ℹ [INFO] Entered customer information for checkout
+2026-12-22 18:22:28 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-22 18:22:28 ℹ [INFO] Continued to checkout overview
+2026-12-22 18:22:31 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-22 18:22:31 ℹ [INFO] Submitted the order
+2026-12-22 18:22:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-22 18:22:38 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-22 18:22:38 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-22 18:22:43 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-22 18:22:43 ℹ [INFO] Opened the shopping cart
+2026-12-22 18:22:47 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-22 18:22:47 ℹ [INFO] Started checkout from the cart
+2026-12-22 18:22:49 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-22 18:22:52 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-22 18:22:55 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-22 18:22:55 ℹ [INFO] Entered customer information for checkout
+2026-12-22 18:22:58 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-22 18:22:58 ℹ [INFO] Continued to checkout overview
+2026-12-22 18:23:03 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-22 18:23:03 ℹ [INFO] Submitted the order

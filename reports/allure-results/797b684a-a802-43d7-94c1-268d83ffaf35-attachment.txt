@@ -1,0 +1,7 @@
+2026-12-22 18:15:43 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 18:15:45 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 18:15:47 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 18:15:47 ℹ [INFO] Submitted login form
+2026-12-22 18:15:48 ℹ [INFO] Clicked on: locator('//button[@class=\'error-button\']')
+2026-12-22 18:15:48 ℹ [INFO] Dismissed login error message
+Dismissed login error message

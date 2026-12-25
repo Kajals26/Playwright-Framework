@@ -1,0 +1,17 @@
+2026-12-22 14:39:15 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:39:16 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:39:19 ✖ [ERROR] Login form submission failed: locator.click: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Login' })
+    - locator resolved to <input type="submit" value="Login" id="login-button" name="login-button" data-test="login-button" class="submit-button btn_action"/>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - performing click action
+
+    at LoginPage.click (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\BasePage.js:61:19)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\LoginPage.js:53:9
+    at LoginPage.login (D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\pages\LoginPage.js:50:7)
+    at D:\Playwright Automation Testing with AI\Automation Testing\Playwright-Framework\tests\CheckoutCompletePageTest\checkoutCompleteScenarios.spec.js:19:3

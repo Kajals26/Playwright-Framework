@@ -1,0 +1,233 @@
+2026-12-22 13:37:14 ℹ [INFO] Starting Excel login scenario: Valid standard login
+2026-12-22 13:37:19 ℹ [INFO] Starting Excel login scenario: Locked out login
+2026-12-22 13:37:24 ℹ [INFO] Starting Excel login scenario: Invalid credentials
+2026-12-22 13:46:49 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:46:49 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:46:49 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:46:49 ℹ [INFO] Submitted login form
+2026-12-22 13:46:49 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 13:46:50 ℹ [INFO] Starting Excel login scenario: Valid standard login
+2026-12-22 13:46:51 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:46:51 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:46:51 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:46:51 ℹ [INFO] Submitted login form
+2026-12-22 13:46:51 ℹ [INFO] Verified expected login error for lockedOut
+2026-12-22 13:46:51 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 13:46:51 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:46:51 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:46:52 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:46:52 ℹ [INFO] Submitted login form
+2026-12-22 13:46:52 ℹ [INFO] Submitted credentials for Excel scenario: Valid standard login
+2026-12-22 13:46:52 ℹ [INFO] Verified successful login for: Valid standard login
+2026-12-22 13:46:52 ℹ [INFO] Starting Excel login scenario: Locked out login
+2026-12-22 13:46:52 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:46:52 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:46:52 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 13:46:53 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:46:53 ℹ [INFO] Submitted login form
+2026-12-22 13:46:53 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 13:46:53 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:46:53 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:46:53 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:46:53 ℹ [INFO] Submitted login form
+2026-12-22 13:46:53 ℹ [INFO] Submitted credentials for Excel scenario: Locked out login
+2026-12-22 13:46:53 ℹ [INFO] Verified login error for Locked out login: Epic sadface: Sorry, this user has been locked out.
+2026-12-22 13:46:53 ℹ [INFO] Starting Excel login scenario: Invalid credentials
+2026-12-22 13:46:54 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:46:54 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 13:46:54 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:46:54 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:46:54 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:46:54 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:46:54 ℹ [INFO] Submitted login form
+2026-12-22 13:46:54 ℹ [INFO] Submitted credentials for Excel scenario: Invalid credentials
+2026-12-22 13:46:54 ℹ [INFO] Verified login error for Invalid credentials: Epic sadface: Username and password do not match any user in this service
+2026-12-22 13:46:55 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 13:46:55 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:46:55 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:46:55 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:46:55 ℹ [INFO] Submitted login form
+2026-12-22 13:46:55 ℹ [INFO] Submitted invalid credentials
+2026-12-22 13:46:55 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-22 13:46:56 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 13:46:56 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:46:56 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:46:56 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:46:56 ℹ [INFO] Submitted login form
+2026-12-22 13:46:56 ℹ [INFO] Submitted credentials for user: standard_user
+2026-12-22 13:46:56 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 13:46:57 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:46:57 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:46:57 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:46:57 ℹ [INFO] Submitted login form
+2026-12-22 13:46:57 ℹ [INFO] Clicked on: locator('#react-burger-menu-btn')
+2026-12-22 13:46:58 ℹ [INFO] Clicked on: getByRole('button', { name: 'Logout' })
+2026-12-22 13:46:58 ℹ [INFO] Logged out of the application
+2026-12-22 13:46:59 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:46:59 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:46:59 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:46:59 ℹ [INFO] Submitted login form
+2026-12-22 13:46:59 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 13:46:59 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:46:59 ℹ [INFO] Submitted login form
+2026-12-22 13:47:00 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:47:00 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:47:01 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:47:01 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:47:01 ℹ [INFO] Submitted login form
+2026-12-22 13:47:01 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:47:01 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:47:01 ℹ [INFO] Submitted login form
+2026-12-22 13:47:01 ℹ [INFO] Clicked on: locator('//button[@class=\'error-button\']')
+2026-12-22 13:47:01 ℹ [INFO] Dismissed login error message
+2026-12-22 13:47:02 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:47:02 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:47:02 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:47:02 ℹ [INFO] Submitted login form
+2026-12-22 13:47:03 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:47:03 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:47:03 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:47:03 ℹ [INFO] Submitted login form
+2026-12-22 13:47:03 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:47:03 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:47:04 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:47:04 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:47:04 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:47:04 ℹ [INFO] Submitted login form
+2026-12-22 13:47:05 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:47:05 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:47:05 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:47:05 ℹ [INFO] Submitted login form
+2026-12-22 13:47:06 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:47:06 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:47:06 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:47:06 ℹ [INFO] Submitted login form
+2026-12-22 13:47:07 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:47:07 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:47:07 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:47:07 ℹ [INFO] Submitted login form
+2026-12-22 13:47:08 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:47:08 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:47:08 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:47:08 ℹ [INFO] Submitted login form
+2026-12-22 13:47:09 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:47:09 ℹ [INFO] Submitted login form
+2026-12-22 13:47:09 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:47:09 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:47:10 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:47:10 ℹ [INFO] Submitted login form
+2026-12-22 14:08:36 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:36 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:36 ℹ [INFO] Starting Excel login scenario: Valid standard login
+2026-12-22 14:08:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:37 ℹ [INFO] Submitted login form
+2026-12-22 14:08:37 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 14:08:37 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 14:08:37 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:37 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:38 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:38 ℹ [INFO] Submitted login form
+2026-12-22 14:08:38 ℹ [INFO] Submitted credentials for Excel scenario: Valid standard login
+2026-12-22 14:08:38 ℹ [INFO] Verified successful login for: Valid standard login
+2026-12-22 14:08:38 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:38 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:39 ℹ [INFO] Starting Excel login scenario: Locked out login
+2026-12-22 14:08:39 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:39 ℹ [INFO] Submitted login form
+2026-12-22 14:08:39 ℹ [INFO] Verified expected login error for lockedOut
+2026-12-22 14:08:39 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 14:08:39 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:39 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:39 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:39 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:40 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:40 ℹ [INFO] Submitted login form
+2026-12-22 14:08:40 ℹ [INFO] Submitted credentials for Excel scenario: Locked out login
+2026-12-22 14:08:40 ℹ [INFO] Verified login error for Locked out login: Epic sadface: Sorry, this user has been locked out.
+2026-12-22 14:08:40 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:40 ℹ [INFO] Submitted login form
+2026-12-22 14:08:40 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 14:08:40 ℹ [INFO] Starting Excel login scenario: Invalid credentials
+2026-12-22 14:08:40 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 14:08:41 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:41 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:41 ℹ [INFO] Submitted login form
+2026-12-22 14:08:41 ℹ [INFO] Submitted credentials for Excel scenario: Invalid credentials
+2026-12-22 14:08:41 ℹ [INFO] Verified login error for Invalid credentials: Epic sadface: Username and password do not match any user in this service
+2026-12-22 14:08:41 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:42 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:42 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 14:08:43 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:43 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:43 ℹ [INFO] Submitted login form
+2026-12-22 14:08:43 ℹ [INFO] Submitted invalid credentials
+2026-12-22 14:08:43 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-22 14:08:43 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 14:08:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:44 ℹ [INFO] Submitted login form
+2026-12-22 14:08:44 ℹ [INFO] Submitted credentials for user: standard_user
+2026-12-22 14:08:44 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 14:08:45 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:45 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:45 ℹ [INFO] Submitted login form
+2026-12-22 14:08:45 ℹ [INFO] Clicked on: locator('#react-burger-menu-btn')
+2026-12-22 14:08:46 ℹ [INFO] Clicked on: getByRole('button', { name: 'Logout' })
+2026-12-22 14:08:46 ℹ [INFO] Logged out of the application
+2026-12-22 14:08:47 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:47 ℹ [INFO] Submitted login form
+2026-12-22 14:08:47 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-22 14:08:47 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:47 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:47 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:47 ℹ [INFO] Submitted login form
+2026-12-22 14:08:48 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:48 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:48 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:48 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:48 ℹ [INFO] Submitted login form
+2026-12-22 14:08:48 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:48 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:48 ℹ [INFO] Submitted login form
+2026-12-22 14:08:48 ℹ [INFO] Clicked on: locator('//button[@class=\'error-button\']')
+2026-12-22 14:08:48 ℹ [INFO] Dismissed login error message
+2026-12-22 14:08:49 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:49 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:50 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:50 ℹ [INFO] Submitted login form
+2026-12-22 14:08:50 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:50 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:50 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:50 ℹ [INFO] Submitted login form
+2026-12-22 14:08:51 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:52 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:52 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:52 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:52 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:52 ℹ [INFO] Submitted login form
+2026-12-22 14:08:53 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:54 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:54 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:54 ℹ [INFO] Submitted login form
+2026-12-22 14:08:56 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:56 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:56 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:56 ℹ [INFO] Submitted login form
+2026-12-22 14:08:57 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:57 ℹ [INFO] Submitted login form
+2026-12-22 14:08:57 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:57 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:57 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:57 ℹ [INFO] Submitted login form
+2026-12-22 14:08:58 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:08:59 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:08:59 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:08:59 ℹ [INFO] Submitted login form
+2026-12-22 14:09:00 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 14:09:00 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 14:09:00 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 14:09:00 ℹ [INFO] Submitted login form
