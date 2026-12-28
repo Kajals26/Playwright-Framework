@@ -35,6 +35,7 @@ export default defineConfig({
     // ← SUMMARIES (10.1)
     ["list"], // live console output
     ["html", { outputFolder: "reports/html-report" }], // clickable HTML report
+    ["junit", { outputFile: "reports/junit-report/results.xml" }], // Jenkins JUnit report
     ["allure-playwright", { resultsDir: "reports/allure-results" }], // rich report
   ],
 
