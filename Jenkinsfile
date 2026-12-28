@@ -32,7 +32,7 @@
                     echo "Checking out branch: ${params.BRANCH}"
                     git branch: params.BRANCH,
                         credentialsId: 'github-credentials',
-                        url: 'https://github.com/Ranjeetvelocity13/5_Sep_Playwright_Framework.git'
+                        url: 'https://github.com/Kajals26/Playwright-Framework.git'
                 }
             }
 
@@ -177,7 +177,7 @@
                         echo 'Sending execution report through email...'
 
                         emailext(
-                            to: 'ranjeetkendre1995@gmail.com',
+                            to: 'kajaldeokate95@gmail.com',
                             mimeType: 'text/html',
                             subject: "Playwright Report - Build #${env.BUILD_NUMBER} - ${currentBuild.currentResult}",
                             body: """
